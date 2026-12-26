@@ -4,6 +4,7 @@ All notable changes to this repository are recorded here in [Keep a Changelog](h
 
 ## [Unreleased]
 
+- trade-performance-coach: ordinary journal words no longer count as a behavior pattern. "Purchased at the planned price" was tagged `fomo_entry` because "purchased" contains "chase", and "after entry I placed the stop loss" was tagged `revenge_trade`, which after two losses in a row turned a clean review into `COOL_DOWN`. "Chasing" is now matched.
 - Market News Analyst now multiplies the price and breadth score by the forward factor, matching the worked examples. The skill and both weekly strategy copies exclude events with missing inputs without estimating values or filling gaps with zero. When no verified event can be scored, the report shows an empty ranking and explains why (Refs #496, #1320).
 - Strategy Research Journal now accepts spaces and tabs before any event in a JSONL import (#1315).
 - Workflow validation now reports `WF-PARSE` when `required_skills` or `optional_skills` is explicitly set to a non-list value such as `false`, `0`, `{}`, `""` or `null`. Omitted fields still default to empty lists (#1302).
